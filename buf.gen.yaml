@@ -1,5 +1,7 @@
 version: v2
 
+# Match the generator headers in proto/gen. Update these pins and commit
+# regenerated bindings together so unrelated dependency PRs stay reproducible.
 plugins:
   - remote: buf.build/protocolbuffers/go:v1.36.11
     out: proto/gen/go
