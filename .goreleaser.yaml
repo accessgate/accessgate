@@ -86,7 +86,7 @@ docker_signs:
 # Container images, one per binary, built per-arch from the multi-stage
 # Dockerfiles and joined into a single multi-arch manifest below.
 #
-# The Dockerfiles build from source (golang:1.26.4 -> distroless/static:nonroot)
+# The Dockerfiles build from source (golang:1.26.12 -> distroless/static:nonroot)
 # using BuildKit TARGETOS/TARGETARCH, so each per-arch image is produced via
 # `docker buildx build --platform linux/<arch>`. dockerfile/use=buildx requires
 # buildx + QEMU set up in the release job (see .github/workflows/ci.yaml).

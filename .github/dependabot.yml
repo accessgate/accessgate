@@ -14,9 +14,13 @@ updates:
       prefix: "build(deps)"
       prefix-development: "build(deps-dev)"
       include: "scope"
+    groups:
+      opentelemetry:
+        patterns:
+          - "go.opentelemetry.io/otel"
+          - "go.opentelemetry.io/otel/*"
     labels:
-      - "dependencies"
-      - "go"
+      - "area/core-runtime"
 
   # GitHub Actions used by workflows in .github/workflows.
   - package-ecosystem: "github-actions"
@@ -31,5 +35,4 @@ updates:
       prefix: "ci(deps)"
       include: "scope"
     labels:
-      - "dependencies"
-      - "github-actions"
+      - "area/packaging"
