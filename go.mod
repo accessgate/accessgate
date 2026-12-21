@@ -4,7 +4,7 @@ go 1.26.12
 
 require (
 	github.com/ArmanAvanesyan/go-config v0.0.13
-	github.com/golang-jwt/jwt/v5 v5.3.1
+	github.com/golang-jwt/jwt/v5 v5.4.0
 	github.com/open-policy-agent/opa v1.23.3
 	github.com/prometheus/client_golang v1.25.0
 	github.com/redis/go-redis/v9 v9.24.1
