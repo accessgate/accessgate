@@ -360,10 +360,12 @@ jobs:
           dh_proxy_digest="$(docker buildx imagetools inspect \
             "docker.io/accessgate/accessgate-proxy:${version}" \
             --format '{{json .Manifest.Digest}}' | tr -d '"')"
-          echo "auth_digest=${auth_digest}" >> "$GITHUB_OUTPUT"
-          echo "proxy_digest=${proxy_digest}" >> "$GITHUB_OUTPUT"
-          echo "dh_auth_digest=${dh_auth_digest}" >> "$GITHUB_OUTPUT"
-          echo "dh_proxy_digest=${dh_proxy_digest}" >> "$GITHUB_OUTPUT"
+          {
+            echo "auth_digest=${auth_digest}"
+            echo "proxy_digest=${proxy_digest}"
+            echo "dh_auth_digest=${dh_auth_digest}"
+            echo "dh_proxy_digest=${dh_proxy_digest}"
+          } >> "$GITHUB_OUTPUT"
 
       - name: Attest build provenance for accessgate-auth image
         uses: actions/attest-build-provenance@v4

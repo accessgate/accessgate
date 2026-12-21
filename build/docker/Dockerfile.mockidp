@@ -2,7 +2,7 @@
 #
 # Multi-stage build for the in-repo mock OIDC issuer (cmd/mockidp).
 #
-#   builder: golang:1.26.4 — compiles a static, CGO-free binary.
+#   builder: golang:1.26.12 — compiles a static, CGO-free binary.
 #   final:   gcr.io/distroless/static:nonroot — no shell, no package manager,
 #            runs as the non-root "nonroot" user.
 #
@@ -16,7 +16,7 @@
 #   docker build -f build/docker/Dockerfile.mockidp .
 
 # --- builder ---------------------------------------------------------------
-FROM --platform=$BUILDPLATFORM golang:1.26.4 AS builder
+FROM --platform=$BUILDPLATFORM golang:1.26.12 AS builder
 
 WORKDIR /src
 

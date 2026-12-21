@@ -46,8 +46,7 @@ jobs:
           go-version-file: go.mod
           cache: true
 
-      # Blocking: the toolchain (go 1.26.4) and OTEL dependency have been bumped
-      # so the scan is clean. A new finding should fail the build.
+      # Keep this blocking for the toolchain and module graph selected in go.mod.
       - name: Run govulncheck
         run: go run golang.org/x/vuln/cmd/govulncheck@latest ./...
 
