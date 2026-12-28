@@ -1,5 +1,5 @@
-github.com/ArmanAvanesyan/go-config v0.0.13 h1:CWkqppw4M6s9cuac5tmNFmD3knbfBEvoCSFQEI4+v2k=
-github.com/ArmanAvanesyan/go-config v0.0.13/go.mod h1:mbs8tlFUIUfxPA2XpVw3+IO7yw7Qx6QZnKKQI65rJHY=
+github.com/ArmanAvanesyan/go-config v0.0.14 h1:9X/o33fGI3zB1SkH6IJnOkVeh0Druyv3Zn7EI9hiK4U=
+github.com/ArmanAvanesyan/go-config v0.0.14/go.mod h1:mbs8tlFUIUfxPA2XpVw3+IO7yw7Qx6QZnKKQI65rJHY=
 github.com/agnivade/levenshtein v1.2.2 h1:fI8RgiztYX1Nn5pBHHqQ9EMCCklhrmXqPRIedFmx5M4=
 github.com/agnivade/levenshtein v1.2.2/go.mod h1:QVVI16kDrtSuwcpd0p1+xMC6Z/VfhtCyDIjcwga4/DU=
 github.com/arbovm/levenshtein v0.0.0-20160628152529-48b4e1c0c4d0 h1:jfIu9sQUG6Ig+0+Ap1h4unLjW6YQJpKZVmUzxsD4E/Q=

@@ -3,7 +3,7 @@ module github.com/accessgate/accessgate
 go 1.26.12
 
 require (
-	github.com/ArmanAvanesyan/go-config v0.0.13
+	github.com/ArmanAvanesyan/go-config v0.0.14
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/open-policy-agent/opa v1.23.3
 	github.com/prometheus/client_golang v1.25.0
